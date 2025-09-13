@@ -9,7 +9,7 @@ services:
       MYSQL_PASSWORD: {password}
       MYSQL_DATABASE: {db_name}
     ports:
-      - 3336:3306
+      - {local_port}:3306
     volumes:
       - {local_path}/data:/var/lib/mysql
       - {local_path}/conf:/etc/mysql
